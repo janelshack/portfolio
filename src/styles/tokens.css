@@ -1,0 +1,70 @@
+:root {
+  /* ========== COLORS (LIGHT MODE) ========== */
+  --color-bg: #ffffff;
+  --color-surface: #fafafa;
+  --color-surface-elevated: #ffffff;
+
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+
+  --color-border: #e2e8f0;
+
+  --color-accent: #c6a75e;
+  --color-accent-hover: #b8964e;
+  --color-accent-soft: #f6f1e3;
+
+  --color-success: #166534;
+  --color-warning: #92400e;
+  --color-error: #b91c1c;
+
+  /* ========== TYPOGRAPHY ========== */
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+
+  /* ========== SPACING ========== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* ========== RADIUS ========== */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* ========== SHADOWS ========== */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== DARK MODE ===== */
+
+[data-theme="dark"] {
+  --color-bg: #0b0b0c;
+  --color-surface: #111113;
+  --color-surface-elevated: #18181b;
+
+  --color-text: #f8fafc;
+  --color-text-muted: #cbd5e1;
+
+  --color-border: #27272a;
+
+  --color-accent: #e6c97a;
+  --color-accent-hover: #f3d891;
+  --color-accent-soft: #2a261a;
+
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
